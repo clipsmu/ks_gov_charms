@@ -1,0 +1,14 @@
+{
+  "resources": {
+    "guides": 465,
+    "designs": 550
+  },
+  "talismans": {
+    "cap":    [2, 2, 2],
+    "watch":  [2, 2, 3],
+    "coat":   [3, 3, 3],
+    "pant":   [3, 3, 3],
+    "belt":   [3, 3, 4],
+    "weapon": [4, 4, 5]
+  }
+}
